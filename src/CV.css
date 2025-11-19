@@ -1,0 +1,488 @@
+/* Estilos generales */
+.app-background {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #81c046 0%, #3b77bc 50%, #0053ee 100%);
+  padding: 20px;
+  font-family: 'Tahoma', sans-serif;
+}
+
+/* Ventana XP */
+.xp-window {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border: 3px solid #0054e3;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3) inset, 2px 2px 4px rgba(0, 0, 0, 0.3);
+  transition: max-width 0.3s;
+}
+
+.xp-window.normal {
+  max-width: 900px;
+}
+
+.xp-window.maximized {
+  max-width: 1200px;
+}
+
+/* Barra de título */
+.xp-titlebar {
+  background: linear-gradient(to right, #0997ff 0%, #0053ee 100%);
+  border-bottom: 1px solid #003c74;
+  padding: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titlebar-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 8px;
+}
+
+.window-icon {
+  width: 16px;
+  height: 16px;
+  background: linear-gradient(to bottom right, #4da6ff, #0066cc);
+  border: 1px solid white;
+  border-radius: 2px;
+}
+
+.window-title {
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.titlebar-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.titlebar-button {
+  width: 24px;
+  height: 20px;
+  border: 1px solid #003c74;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: white;
+}
+
+.minimize-btn, .maximize-btn {
+  background: linear-gradient(to bottom, #4da6ff, #0066cc);
+}
+
+.minimize-btn:hover, .maximize-btn:hover {
+  background: linear-gradient(to bottom, #66b3ff, #0073e6);
+}
+
+.close-btn {
+  background: linear-gradient(to bottom, #ff6666, #cc0000);
+}
+
+.close-btn:hover {
+  background: linear-gradient(to bottom, #ff8080, #e60000);
+}
+
+/* Barra de menú */
+.menu-bar {
+  background: linear-gradient(to bottom, #e6f2ff, #cce5ff);
+  border-bottom: 1px solid #b3b3b3;
+  padding: 4px 8px;
+  display: flex;
+  gap: 16px;
+  font-size: 12px;
+}
+
+.menu-item {
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.menu-item:hover {
+  background: #b3d9ff;
+}
+
+/* Barra de herramientas */
+.toolbar {
+  background: #ece9d8;
+  border-bottom: 2px solid #999;
+  padding: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+/* Botones XP */
+.xp-button {
+  background: linear-gradient(to bottom, #ffffff 0%, #ece9d8 100%);
+  border: 1px solid #003c74;
+  border-radius: 3px;
+  box-shadow: 1px 1px 0 rgba(255, 255, 255, 0.5) inset, 0 1px 2px rgba(0, 0, 0, 0.2);
+  padding: 6px 12px;
+  font-size: 12px;
+  font-family: 'Tahoma', sans-serif;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.xp-button:hover {
+  background: linear-gradient(to bottom, #fff 0%, #f0ede0 100%);
+}
+
+.xp-button:active {
+  background: linear-gradient(to bottom, #e0ddd0 0%, #ece9d8 100%);
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2) inset;
+}
+
+/* Inputs XP */
+.xp-input {
+  border: 2px inset #c0c0c0;
+  background: white;
+  font-family: 'Tahoma', 'MS Sans Serif', sans-serif;
+  padding: 4px 8px;
+  font-size: 13px;
+  width: 100%;
+}
+
+.xp-input:focus {
+  outline: 1px solid #0078d7;
+  outline-offset: -2px;
+}
+
+.input-large {
+  font-size: 20px;
+  font-weight: bold;
+  padding: 6px 8px;
+}
+
+.input-small {
+  flex: 1;
+  font-size: 12px;
+}
+
+textarea.xp-input {
+  resize: vertical;
+  font-family: 'Tahoma', sans-serif;
+}
+
+/* Contenido */
+.xp-content {
+  background: #ece9d8;
+  padding: 24px;
+  min-height: 500px;
+}
+
+/* Paneles */
+.xp-panel {
+  background: white;
+  border: 1px solid #003c74;
+  box-shadow: 1px 1px 0 rgba(255, 255, 255, 0.5) inset;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.header-panel {
+  padding: 24px;
+}
+
+/* Header */
+.header-container {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.avatar {
+  width: 128px;
+  height: 128px;
+  background: linear-gradient(to bottom right, #b3d9ff, #66b3ff);
+  border: 4px double #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.avatar-text {
+  font-size: 40px;
+  font-weight: bold;
+  color: #0066cc;
+}
+
+.header-info {
+  flex: 1;
+}
+
+.name-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #3B77BC;
+  margin-bottom: 4px;
+}
+
+.job-title {
+  font-size: 16px;
+  color: #DE482B;
+  margin-bottom: 12px;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Secciones */
+.section-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #ccc;
+}
+
+.section-icon {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.section-icon.yellow {
+  background: #FCCF03;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #3B77BC;
+}
+
+.section-text {
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Iconos de colores */
+.icon-blue { color: #3B77BC; }
+.icon-red { color: #DE482B; }
+.icon-green { color: #81C046; }
+.icon-yellow { color: #FCCF03; }
+
+/* Experiencia */
+.experience-item {
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #ccc;
+}
+
+.experience-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.job-position {
+  font-size: 16px;
+  font-weight: bold;
+  color: #DE482B;
+  margin-bottom: 4px;
+}
+
+.company-name {
+  font-weight: 600;
+  color: #81C046;
+  margin-bottom: 4px;
+}
+
+.period {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.description {
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Educación */
+.education-item {
+  margin-bottom: 12px;
+}
+
+.degree {
+  font-weight: bold;
+  color: #DE482B;
+  margin-bottom: 4px;
+}
+
+.institution {
+  color: #81C046;
+  margin-bottom: 4px;
+}
+
+/* Habilidades */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-badge {
+  padding: 6px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: white;
+  border: 2px solid #666;
+  box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+/* Cajas de edición */
+.edit-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.edit-box {
+  padding: 12px;
+  border: 1px solid #ccc;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.blue-box {
+  background: #f0f8ff;
+  border-color: #b3d9ff;
+}
+
+.orange-box {
+  background: #fff5e6;
+  border-color: #ffd9b3;
+}
+
+.delete-btn {
+  color: #DE482B;
+  width: fit-content;
+}
+
+.add-btn {
+  margin-top: 8px;
+}
+
+/* Barra de estado */
+.status-bar {
+  background: linear-gradient(to bottom, #e6f2ff, #cce5ff);
+  border-top: 2px solid #999;
+  padding: 4px 12px;
+  font-size: 11px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.status-item {
+  padding: 2px 8px;
+}
+
+.status-item.bordered {
+  border-right: 2px solid #999;
+  border-left: 2px solid #999;
+  padding-right: 16px;
+  padding-left: 16px;
+}
+
+.status-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.status-indicator {
+  width: 64px;
+  height: 12px;
+  background: linear-gradient(to right, #66cc66, #4da64d);
+  border: 1px solid #666;
+}
+
+/* Loading */
+.loading-screen {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #81c046, #3b77bc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Tahoma', sans-serif;
+}
+
+.loading-box {
+  background: white;
+  border: 2px solid #666;
+  padding: 24px;
+  box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.loading-text {
+  color: #333;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.loading-bar {
+  width: 192px;
+  height: 16px;
+  background: #e0e0e0;
+  border: 1px solid #666;
+}
+
+.loading-progress {
+  height: 100%;
+  background: linear-gradient(to right, #0066cc, #0099ff);
+  width: 70%;
+  animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+/* Impresión */
+@media print {
+  body { margin: 0; padding: 0; }
+  .no-print { display: none !important; }
+  .xp-window { 
+    border: none !important;
+    box-shadow: none !important;
+    max-width: 100% !important;
+  }
+  .xp-content {
+    background: white !important;
+    padding: 0 !important;
+  }
+}
